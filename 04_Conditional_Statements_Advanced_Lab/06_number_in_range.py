@@ -1,0 +1,15 @@
+# Да се напише програма, която проверява дали въведеното от потребителя число е в интервала [-100, 100]
+# и е различно от 0 и извежда "Yes", ако отговаря на условията, или "No" ако е извън тях.
+
+number = int(input())
+result = ""
+
+if number >= -100 and number <= 100 and number != 0:
+    result = "Yes"
+else:
+    result = "No"
+print (result)
+
+# !!!!! 2ри вариант !!!!!
+print = "Yes" if - 100 <= number <= 100 and number != 0 else print = "No"
+
